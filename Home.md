@@ -410,7 +410,7 @@ Dukungan Anda menjadi salah satu motivasi untuk terus mengelola dan mengembangka
 
 ---
 
-> [!TIPS]
+> [!TIP]
 > **Selamat memulai mencatat hal-hal penting dengan privat, leluasa, dan penuh gaya.**
 
 Salam Journaling,
