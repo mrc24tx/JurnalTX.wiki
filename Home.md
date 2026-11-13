@@ -302,6 +302,7 @@ Ketika berada di area pengetikan, klik kanan *mouse* untuk menampilkan menu yang
 Termasuk *shortcut keyboard standard* `Ctrl+c`, `Ctrl+v`, `Ctrl+x`.
 
 Untuk Insert Emoji, dapat tekan `Ctrl+;` atau `Ctrl+.` untuk menampilkan pilihan emoji.
+
 ---
 
 ### 15. Pencarian dan Pengelolaan Catatan
