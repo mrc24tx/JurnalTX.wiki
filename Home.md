@@ -33,15 +33,15 @@ Langkah-langkah:
 > Misal, versi 1.0.0 --> `jurnaltx_1.0.0_linux_amd64.tar.gz`
 2. Ekstrak unduhan.
 3. Masuk ke dalam *folder* `jurnaltx_1.0.0_linux_amd64`.
-4. Pindahkan *folder* `jurnalTX_1-0-0` ke direktori yang Anda inginkan.
-5. Lalu, masuk ke dalam *folder* `jurnalTX_1-0-0` dan temukan *file* `JurnalTX.bin`.
+4. Pindahkan *folder* `jurnalTX_v1-0-0` ke direktori yang Anda inginkan.
+5. Lalu, masuk ke dalam *folder* `jurnalTX_v1-0-0` dan temukan *file* `JurnalTX.bin`.
 6. Pastikan *file* `JurnalTX.bin` memiliki izin untuk dijalankan sebagai *executable*. Caranya, klik kanan pada *file* tersebut, kemudian aktifkan opsi **Run as executable**.
 7. Klik dua kali pada *file* `JurnalTX.bin` untuk menjalankan aplikasi.
 
 Selanjutnya, buat atau tentukan sebuah *folder* kosong yang akan digunakan sebagai tempat penyimpanan seluruh Catatan dan Jurnal Anda.
 
 > [!CAUTION]
-> Jangan menjalankan *file* `JurnalTX.bin` dari luar *folder* `jurnalTX_1-0-0`. Hal tersebut dapat menyebabkan aplikasi kehilangan *path* atau pemetaan fungsi dan *file*-*file* yang diperlukan.
+> Jangan menjalankan *file* `JurnalTX.bin` dari luar *folder* `jurnalTX_v1-0-0`. Hal tersebut dapat menyebabkan aplikasi kehilangan *path* atau pemetaan fungsi dan *file*-*file* yang diperlukan.
 
 **Integrasi dengan menu aplikasi Linux**
 
@@ -268,7 +268,7 @@ Jika terdapat teks pada jurnal di tanggal tertentu, tanggal tersebut akan memili
 Anda dapat mengganti ikon kalender sesuai selera dengan memasukkan file PNG ke direktori:
 
 ```text
-.config/jurnaltx/
+~/.config/jurnaltx/
 ```
 
 Direktori tersebut juga digunakan untuk menyimpan *file* `custom.css` dan `settings.ini`.
@@ -354,9 +354,9 @@ Meskipun *link upload* di dalam catatan sudah dihapus atau halaman catatan telah
 
 ---
 
-### 19. Kustomisasi Tema Syntax Highlighting
+### 19. Kustomisasi Tema (Advanced Custom)
 
-Anda dapat menambahkan tema *syntax highlighting* sendiri menggunakan *file* XML kustom.
+Anda dapat menambahkan tema sendiri menggunakan *file* XML kustom.
 
 *File* XML harus mengikuti format standar XML tema GtkSourceView.
 
