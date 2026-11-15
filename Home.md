@@ -411,6 +411,14 @@ Dukungan Anda menjadi salah satu motivasi untuk terus mengelola dan mengembangka
 
 ---
 
+Watch On Youtube:
+
+### TUTORIAL - INSTALASI N CARA PAKAI APLIKASI GRATIS JURNALTX | APLIKASI NOTES LEBIH RINGAN DARI LOGSEQ
+
+[![TUTORIAL - INSTALASI N CARA PAKAI APLIKASI GRATIS JURNALTX | APLIKASI NOTES LEBIH RINGAN DARI LOGSEQ](https://img.youtube.com/vi/Npz5gsmW2Dg/0.jpg)](https://www.youtube.com/watch?v=Npz5gsmW2Dg)
+
+---
+
 > [!TIP]
 > **Selamat memulai mencatat hal-hal penting dengan privat, leluasa, dan penuh gaya.**
 
