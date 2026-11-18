@@ -1,6 +1,6 @@
 # JurnalTX – Aplikasi Jurnal Versi Desktop Linux
 
-Latest: **Versi 1.0.0**
+Latest: **Versi 1.1.0**
 
 <img width="200" height="200" alt="logojurnaltx" src="https://github.com/user-attachments/assets/3aba1629-acb1-4aac-ae92-1756546cc593" style="pading-top:25; padding-bottom:24" />
 
@@ -30,18 +30,18 @@ Langkah-langkah:
 
 1. Unduh *file* **.tar.gz** dari halaman [https://github.com/mrc24tx/JurnalTX/releases](https://github.com/mrc24tx/JurnalTX/releases).
 > [!NOTE]
-> Misal, versi 1.0.0 --> `jurnaltx_1.0.0_linux_amd64.tar.gz`
+> Misal, versi 1.0.0 --> `jurnaltx_1.1.0_linux_amd64_en.tar.gz`
 2. Ekstrak unduhan.
-3. Masuk ke dalam *folder* `jurnaltx_1.0.0_linux_amd64`.
-4. Pindahkan *folder* `jurnalTX_v1-0-0` ke direktori yang Anda inginkan.
-5. Lalu, masuk ke dalam *folder* `jurnalTX_v1-0-0` dan temukan *file* `JurnalTX.bin`.
+3. Masuk ke dalam *folder* `jurnaltx_1.1.0_linux_amd64_en`.
+4. Pindahkan *folder* `jurnalTX_v1-1-0_en` ke direktori yang Anda inginkan.
+5. Lalu, masuk ke dalam *folder* `jurnalTX_v1-1-0_en` dan temukan *file* `JurnalTX.bin`.
 6. Pastikan *file* `JurnalTX.bin` memiliki izin untuk dijalankan sebagai *executable*. Caranya, klik kanan pada *file* tersebut, kemudian aktifkan opsi **Run as executable**.
 7. Klik dua kali pada *file* `JurnalTX.bin` untuk menjalankan aplikasi.
 
 Selanjutnya, buat atau tentukan sebuah *folder* kosong yang akan digunakan sebagai tempat penyimpanan seluruh Catatan dan Jurnal Anda.
 
 > [!CAUTION]
-> Jangan menjalankan *file* `JurnalTX.bin` dari luar *folder* `jurnalTX_v1-0-0`. Hal tersebut dapat menyebabkan aplikasi kehilangan *path* atau pemetaan fungsi dan *file*-*file* yang diperlukan.
+> Jangan menjalankan *file* `JurnalTX.bin` dari luar *folder* `jurnalTX_v1-1-0_en`. Hal tersebut dapat menyebabkan aplikasi kehilangan *path* atau pemetaan fungsi dan *file*-*file* yang diperlukan.
 
 **Integrasi dengan menu aplikasi Linux**
 
@@ -308,9 +308,7 @@ Untuk Insert Emoji, dapat tekan `Ctrl+;` atau `Ctrl+.` untuk menampilkan pilihan
 ### 15. Pencarian dan Pengelolaan Catatan
 
 Pada *sidebar* atau panel sebelah kiri terdapat kolom pencarian dan daftar catatan.
-
 Anda cukup mengetikkan judul catatan pada kolom pencarian. Aplikasi akan menyaring daftar catatan berdasarkan karakter yang dimasukkan.
-
 Jika catatan yang dicari belum tersedia, ketikkan judulnya hingga selesai kemudian tekan **ENTER** untuk membuat halaman catatan baru.
 
 **Rename dan Delete**
@@ -322,40 +320,60 @@ Klik kanan pada salah satu catatan di *sidebar* untuk menampilkan menu:
 
 ---
 
-### 16. Penyimpanan Dengan *File* Markdown
+### 16. Pencarian Teks Tertentu Di Jurnal dan Catatan  (Versi 1.1.0)
+
+Ketika catatan atau jurnal yang sudah semakin banyak, maka terdapat fitur pencarian teks pada seluruh Jurnal dan Catatan dengan menekan tombol **Scrapping Text**.
+
+Setelah mengetikkan teks yang ingin dicari, lalu tekan Enter atau tombol Cari. Maka selanjutnya akan muncul teks tersebut muncul di Jurnal atau Catatan dengan judul apa. Anda dapat langsung klik dan akan diarahkan ke bagian teks tersebut berada.
+
+---
+
+### 17. Pengelolaan File Assets
+
+File yang diunggah melalui fitur *Upload File* atau *Upload Gambar* akan disimpan di dalam folder `Assets`.
+Penghapusan Catatan yang berisi link file tidak akan otomatis menghapus file di dalam folder `Assets`.
+Hal ini merupakan mekanisme perlindungan agar file penting tidak terhapus secara tidak sengaja.
+Meskipun link upload di dalam catatan sudah dihapus atau halaman catatan telah dihapus, file aslinya tetap aman tersimpan di folder `Assets`.
+
+> [!NOTE]
+>Jika anda ingin menghapus atau memeriksa apakah ada file yang tidak terhubung dengan Jurnal atau Catatan apapun, anda dapat akses halaman **File List**.
+
+---
+
+### 18. Daftar File dan Validitas Link (Versi 1.1.0)
+
+Anda dapat memeriksa file apa saja pada folder Assets dengan menekan tombol **File List**. Anda akan diarahkan ke halaman Daftar Teks yang menampilkan seluruh file yang berada di folder Assets, sekaligus pemeriksaan otomatis file tersebut memiliki link di Jurnal atau Catatan dengan judul apa. Jika terdapat file yang tidak terhubung dengan Jurnal atau Catatan apapun, maka akan muncul emoji link broken ⛓️‍💥.
+
+Anda dapat menekan tombol Salin link teks mentah untuk menggunakan link terhadap file tersebut di Catatan atau Jurnal anda. Pertanda merujuk pada file yang sudah ada.
+
+Anda dapat menekan tombol Hapus File untuk menghapus file dari folder Assets.
+
+> [!CAUTION]
+>- File yang sudah dihapus tidak dapat di-*undo*.
+>- Pergunakan fitur ini dengan hati-hati.
+
+---
+
+### 19. Penyimpanan Dengan *File* Markdown
 
 Setiap teks yang Anda ketik akan langsung disimpan secara *real-time* ke dalam *file* dengan format Markdown di belakang layar aplikasi.
-
 *File*-*File* tersebut tersimpan pada direktori utama yang Anda tentukan saat pertama kali menggunakan aplikasi, dengan pembagian *folder*:
 
-- `Catatan`
-- `Jurnal`
+- `Note`
+- `Journal`
 
 Dengan demikian, data jurnal dan data catatan anda tersimpan sebagai *file* Markdown pada masing-masing folder tersebut dan dapat anda gunakan untuk keperluan transfer catatan ke aplikasi lain yang anda inginkan.
 
 ---
 
-### 17. Pengaturan dan Kustomisasi Tampilan
+### 20. Pengaturan dan Kustomisasi Tampilan
 
-Di atas kolom pencarian catatan terdapat ikon **Pengaturan**.
-
+Di atas kolom pencarian catatan terdapat ikon **Settings**.
 Klik ikon tersebut untuk melakukan kustomisasi warna tampilan dan pengaturan aplikasi sesuai selera.
 
 ---
 
-### 18. Pengelolaan File Assets
-
-File yang diunggah melalui fitur *Upload File* atau *Upload* Gambar akan disimpan di dalam *folder* `Assets`.
-
-Penghapusan Catatan dengan *link file* tidak akan otomatis menghapus *file* di dalam *folder* `Assets`.
-
-Hal ini merupakan mekanisme perlindungan agar *file* penting tidak terhapus secara tidak sengaja.
-
-Meskipun *link upload* di dalam catatan sudah dihapus atau halaman catatan telah dihapus, *file* aslinya tetap aman tersimpan di *folder* `Assets`.
-
----
-
-### 19. Kustomisasi Tema (Advanced Custom)
+### 21. Kustomisasi Tema (Advanced Custom)
 
 Anda dapat menambahkan tema sendiri menggunakan *file* XML kustom.
 
@@ -391,7 +409,7 @@ Aplikasi ini dibangun menggunakan bahasa pemrograman python dan library pendukun
 
 ## Dukungan dan Pengembangan
 
-JurnalTX versi 1.0.0 tersedia **100% gratis dan privat** untuk digunakan.
+JurnalTX versi 1.1.0 tersedia **100% gratis dan privat** untuk digunakan.
 
 Jika anda memiliki saran, masukan, laporan masalah, atau pengalaman selama menggunakan aplikasi ini, silakan menyampaikannya melalui tab **Issues** pada GitHub.
 
