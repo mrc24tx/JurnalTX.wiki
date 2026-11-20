@@ -1,19 +1,20 @@
 # JurnalTX – Desktop Journaling Application for Linux
 
-Latest: **Version 1.1.0**
+Latest: **Version 1.2.0**
 
 <img width="200" height="200" alt="logojurnaltx" src="https://github.com/user-attachments/assets/3aba1629-acb1-4aac-ae92-1756546cc593" style="pading-top:25; padding-bottom:24" />
 
 <br>
 <br>
 
-**JurnalTX** is a desktop journaling application specifically designed for Linux operating systems (tested and running smoothly on Ubuntu 24.04). This application is **lightweight**, **simple**, and can be utilized for various personal and private note-taking needs, such as managing assignments, work, projects, personal diaries, and other important records.
+**JurnalTX** is a desktop journaling application specifically designed for Linux operating systems (tested and running smoothly on Ubuntu 24.04). This application is **lightweight**, **simple**, and can be utilized for various personal and private note-taking needs, such as managing assignments, work, projects, personal diaries, and other important records. Orphan Files detection and Orphan Files massive purge.
 
 **Journaling** and **note-taking** are two essential activities that promote organization, track sequential steps, and provide thorough documentation for assignments and projects. Human memory is inherently limited. Many inventors and experts frequently have their personal notes examined to understand their perspectives, discoveries, or life experiences, which often serve as historical or biographical references. Documenting personal growth and positive milestones along life's journey also becomes a cherished form of memorabilia. All of this can be seamlessly accomplished using the JurnalTX Application.
 
 <br>
 
 ---
+
 ## Download
 Please visit the **Releases** page to download the available version of the application. Click the link below:
 
@@ -22,6 +23,7 @@ Please visit the **Releases** page to download the available version of the appl
 <br>
 
 ---
+
 ## Installation
 
 JurnalTX is distributed as a ***Standalone*** package, meaning it does not require a traditional installation process (*Portable Folder*).
@@ -30,18 +32,18 @@ Follow these steps:
 
 1. Download the **.tar.gz** file from [https://github.com/mrc24tx/JurnalTX/releases](https://github.com/mrc24tx/JurnalTX/releases).
 > [!NOTE]
-> For example, version 1.1.0 --> `jurnaltx_1.1.0_linux_amd64_en.tar.gz`
+> For example, version 1.2.0 --> `jurnaltx_1.2.0_linux_amd64_en.tar.gz`
 2. Extract the downloaded archive.
-3. Open the `jurnaltx_1.1.0_linux_amd64_en` *folder*.
-4. Move the `jurnalTX_v1-1-0_en` *folder* to your preferred directory.
-5. Next, open the `jurnalTX_v1-1-0_en` *folder* and locate the `JurnalTX.bin` *file*.
+3. Open the `jurnaltx_1.2.0_linux_amd64_en` *folder*.
+4. Move the `jurnalTX_v1-2-0_en` *folder* to your preferred directory.
+5. Next, open the `jurnalTX_v1-2-0_en` *folder* and locate the `JurnalTX.bin` *file*.
 6. Ensure that the `JurnalTX.bin` *file* has permission to run as an *executable*. To do this, right-click the *file*, open its properties/permissions, and enable the **Run as executable** option.
 7. Double-click the `JurnalTX.bin` *file* to launch the application.
 
 Subsequently, create or designate an empty *folder* to serve as the storage directory for all your Notes and Journals.
 
 > [!CAUTION]
-> Do not execute the `JurnalTX.bin` *file* from outside the `jurnalTX_v1-1-0_en` *folder*. Doing so may cause the application to lose its directory paths or the mapping of required functions and files.
+> Do not execute the `JurnalTX.bin` *file* from outside the `jurnalTX_v1-2-0_en` *folder*. Doing so may cause the application to lose its directory paths or the mapping of required functions and files.
 
 **Linux Application Menu Integration**
 
@@ -50,6 +52,7 @@ You may create a `.desktop` *file* to display the JurnalTX application within yo
 <br>
 
 ---
+
 ## Application Features
 
 JurnalTX is equipped with a variety of features designed to support your note-taking and *journaling* activities, including:
@@ -189,7 +192,7 @@ Format:
 >The alert content is written on the subsequent line.
 ```
 
-Replace `VARIABLE` with any of the following supported:
+Replace `VARIABLE` with any of the following supported keywords:
 
 **English VARIABLE:**
 
@@ -348,13 +351,21 @@ You can click the **Copy Raw Text Link** button to copy the Markdown link for an
 
 You can also click the **Delete File** button to permanently remove a file from the `Assets` folder.
 
+You can also click the **Purge** button to massive deletion all files that detected as the orphan file. *(Version 1.2.0)*
+
 > [!CAUTION]
 > - Once deleted, files cannot be recovered (*undo* is not supported).
 > - Please utilize this feature with caution.
 
 ---
 
-### 19. Markdown *File* Storage
+### 20. Centralized Uncomplete Task (Version 1.2.0)
+
+All uncompleted tasks on journals or notes, can be seen on Task List. Its checkbox can be clicked to declare it as completed task and automatically synchronized at its source page.
+
+---
+
+### 21. Markdown *File* Storage
 
 Every character you type is automatically saved in *real-time* into plain-text Markdown *files* in the background.
 These *files* are stored inside the primary directory you designated upon launching the application for the first time, organized into the following *folders*:
@@ -366,14 +377,26 @@ Consequently, all your journal entries and notes are preserved as standard Markd
 
 ---
 
-### 20. Settings and Interface Customization
+### 22. PDF Exporting for Journals or Notes (Version 1.2.0)
+
+On the opened page, Journal or Note, can be exported to PDF from right click menu.
+
+---
+
+### 23. Song Player (Version 1.2.0)
+
+While you are typing, you can play your favorite songs which you have put in `Songs` folder. There is a bar which contains standard music player buttons such as Play, Pause, Next, Previous, Stop, and the song title.
+
+---
+
+### 24. Settings and Interface Customization
 
 Located above the note search bar is the **Settings** icon.
 Click this icon to customize the interface color scheme and configure application preferences to suit your workflow.
 
 ---
 
-### 21. Theme Customization (Advanced)
+### 25. Theme Customization (Advanced)
 
 You can install custom editor themes using custom XML *files*.
 
@@ -409,7 +432,7 @@ The application is developed using the Python programming language and its suppo
 
 ## Support and Development
 
-JurnalTX version 1.1.0 is available **100% free and private** for personal use.
+JurnalTX version 1.2.0 is available **100% free and private** for personal use.
 
 If you have suggestions, feedback, bug reports, or would like to share your experience using the application, please submit them via the **Issues** tab on GitHub:
 
@@ -431,7 +454,6 @@ Your support serves as great motivation to continue maintaining and improving th
 
 > [!TIP]
 > **Enjoy documenting your important moments privately, freely, and in style.**
-
 
 Happy Journaling,
 
