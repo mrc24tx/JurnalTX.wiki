@@ -1,6 +1,6 @@
 # JurnalTX – Aplikasi Jurnal Versi Desktop Linux
 
-Latest: **Versi 1.1.0**
+Latest: **Versi 1.2.0**
 
 <img width="200" height="200" alt="logojurnaltx" src="https://github.com/user-attachments/assets/3aba1629-acb1-4aac-ae92-1756546cc593" style="pading-top:25; padding-bottom:24" />
 
@@ -14,6 +14,7 @@ Latest: **Versi 1.1.0**
 <br>
 
 ---
+
 ## Download
 Silakan kunjungi halaman **Releases** untuk mengunduh versi aplikasi yang tersedia. Klik link berikut:
 
@@ -22,6 +23,7 @@ Silakan kunjungi halaman **Releases** untuk mengunduh versi aplikasi yang tersed
 <br>
 
 ---
+
 ## Instalasi
 
 JurnalTX tersedia dalam bentuk ***Standalone***, sehingga tidak memerlukan proses instalasi seperti aplikasi pada umumnya (*Portable Folder*).
@@ -30,11 +32,11 @@ Langkah-langkah:
 
 1. Unduh *file* **.tar.gz** dari halaman [https://github.com/mrc24tx/JurnalTX/releases](https://github.com/mrc24tx/JurnalTX/releases).
 > [!NOTE]
-> Misal, versi 1.0.0 --> `jurnaltx_1.1.0_linux_amd64_en.tar.gz`
+> Misal, versi 1.2.0 --> `jurnaltx_1.2.0_linux_amd64_en.tar.gz`
 2. Ekstrak unduhan.
-3. Masuk ke dalam *folder* `jurnaltx_1.1.0_linux_amd64_en`.
-4. Pindahkan *folder* `jurnalTX_v1-1-0_en` ke direktori yang Anda inginkan.
-5. Lalu, masuk ke dalam *folder* `jurnalTX_v1-1-0_en` dan temukan *file* `JurnalTX.bin`.
+3. Masuk ke dalam *folder* `jurnaltx_1.2.0_linux_amd64_en`.
+4. Pindahkan *folder* `jurnalTX_v1-2-0_en` ke direktori yang Anda inginkan.
+5. Lalu, masuk ke dalam *folder* `jurnalTX_v1-2-0_en` dan temukan *file* `JurnalTX.bin`.
 6. Pastikan *file* `JurnalTX.bin` memiliki izin untuk dijalankan sebagai *executable*. Caranya, klik kanan pada *file* tersebut, kemudian aktifkan opsi **Run as executable**.
 7. Klik dua kali pada *file* `JurnalTX.bin` untuk menjalankan aplikasi.
 
@@ -50,6 +52,7 @@ Anda dapat membuat *file* `.desktop` agar aplikasi JurnalTX tampil di menu aplik
 <br>
 
 ---
+
 ## Fitur Aplikasi
 
 JurnalTX dilengkapi dengan berbagai fitur untuk menunjang kegiatan pencatatan dan *journaling* seperti:
@@ -342,11 +345,13 @@ Meskipun link upload di dalam catatan sudah dihapus atau halaman catatan telah d
 
 ### 18. Daftar File dan Validitas Link (Versi 1.1.0)
 
-Anda dapat memeriksa file apa saja pada folder Assets dengan menekan tombol **File List**. Anda akan diarahkan ke halaman Daftar Teks yang menampilkan seluruh file yang berada di folder Assets, sekaligus pemeriksaan otomatis file tersebut memiliki link di Jurnal atau Catatan dengan judul apa. Jika terdapat file yang tidak terhubung dengan Jurnal atau Catatan apapun, maka akan muncul emoji link broken ⛓️‍💥.
+Anda dapat memeriksa file apa saja pada folder Assets dengan menekan tombol **File List**. Anda akan diarahkan ke halaman Daftar Teks yang menampilkan seluruh file yang berada di folder Assets, sekaligus pemeriksaan otomatis file tersebut memiliki link di Jurnal atau Catatan dengan judul apa. Jika terdapat file yang tidak terhubung (Orphan Files) dengan Jurnal atau Catatan apapun, maka akan muncul emoji link broken ⛓️‍💥.
 
 Anda dapat menekan tombol Salin link teks mentah untuk menggunakan link terhadap file tersebut di Catatan atau Jurnal anda. Pertanda merujuk pada file yang sudah ada.
 
 Anda dapat menekan tombol Hapus File untuk menghapus file dari folder Assets.
+
+Anda juga dapat menekan tombol Purge, untuk penghapusan massal file-file tidak tertaut. (Versi 1.2.0)
 
 > [!CAUTION]
 >- File yang sudah dihapus tidak dapat di-*undo*.
@@ -354,7 +359,13 @@ Anda dapat menekan tombol Hapus File untuk menghapus file dari folder Assets.
 
 ---
 
-### 19. Penyimpanan Dengan *File* Markdown
+### 20. Daftar Tugas Terpusat (Versi 1.2.0)
+
+Seluruh tugas yang belum selesai di seluruh jurnal atau catatan dapat dilihat pada halaman **Task List**. Dapat diklik untuk menyatakan sebagai tugas yang sudah selesai dan otomatis sikron dengan task pada halaman catatan atau jurnal bersangkutan.
+
+---
+
+### 21. Penyimpanan Dengan *File* Markdown
 
 Setiap teks yang Anda ketik akan langsung disimpan secara *real-time* ke dalam *file* dengan format Markdown di belakang layar aplikasi.
 *File*-*File* tersebut tersimpan pada direktori utama yang Anda tentukan saat pertama kali menggunakan aplikasi, dengan pembagian *folder*:
@@ -366,14 +377,26 @@ Dengan demikian, data jurnal dan data catatan anda tersimpan sebagai *file* Mark
 
 ---
 
-### 20. Pengaturan dan Kustomisasi Tampilan
+### 22. Ekspor Jurnal dan Catatan ke PDF (Versi 1.2.0)
+
+Pada halaman yang sedang terbuka, baik halaman Jurnal atau Catatan, dapat diekspor ke PDF dengan cara klik kanan dan pilih **Export to PDF**.
+
+---
+
+### 23. Pemutar Lagu (Versi 1.2.0)
+
+Ketika anda mengetik, anda bisa memutar lagu favorit yang telah anda masukkan ke folder `Songs`. Terdapat bar yang berisi tombol standar dari music player seperti Play, Pause, Stop, Next, Previous, dan judul lagu yang sedang diputar.
+
+---
+
+### 24. Pengaturan dan Kustomisasi Tampilan
 
 Di atas kolom pencarian catatan terdapat ikon **Settings**.
 Klik ikon tersebut untuk melakukan kustomisasi warna tampilan dan pengaturan aplikasi sesuai selera.
 
 ---
 
-### 21. Kustomisasi Tema (Advanced Custom)
+### 25. Kustomisasi Tema (Advanced Custom)
 
 Anda dapat menambahkan tema sendiri menggunakan *file* XML kustom.
 
@@ -409,7 +432,7 @@ Aplikasi ini dibangun menggunakan bahasa pemrograman python dan library pendukun
 
 ## Dukungan dan Pengembangan
 
-JurnalTX versi 1.1.0 tersedia **100% gratis dan privat** untuk digunakan.
+JurnalTX versi 1.2.0 tersedia **100% gratis dan privat** untuk digunakan.
 
 Jika anda memiliki saran, masukan, laporan masalah, atau pengalaman selama menggunakan aplikasi ini, silakan menyampaikannya melalui tab **Issues** pada GitHub.
 
@@ -429,7 +452,7 @@ Dukungan Anda menjadi salah satu motivasi untuk terus mengelola dan mengembangka
 
 ---
 
-Watch On Youtube:
+Lihat di Youtube tentang standar pemakaian v1.0.0:
 
 ### TUTORIAL - INSTALASI N CARA PAKAI APLIKASI GRATIS JURNALTX | APLIKASI NOTES LEBIH RINGAN DARI LOGSEQ
 
