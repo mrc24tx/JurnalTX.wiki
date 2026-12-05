@@ -1,13 +1,13 @@
 # JurnalTX – Desktop Journaling Application for Linux
 
-Latest: **Version 1.2.0**
+Latest: **Version 1.3.0**
 
 <img width="200" height="200" alt="logojurnaltx" src="https://github.com/user-attachments/assets/3aba1629-acb1-4aac-ae92-1756546cc593" style="pading-top:25; padding-bottom:24" />
 
 <br>
 <br>
 
-**JurnalTX** is a desktop journaling application specifically designed for Linux operating systems (tested and running smoothly on Ubuntu 24.04). This application is **lightweight**, **simple**, and can be utilized for various personal and private note-taking needs, such as managing assignments, work, projects, personal diaries, and other important records. Orphan Files detection and Orphan Files massive purge.
+**JurnalTX** is a desktop journaling application specifically designed for Linux operating systems (tested and running smoothly on Ubuntu 24.04). This application is **lightweight**, **simple**, and can be utilized for various personal and private note-taking needs, such as managing assignments, work, projects, personal diaries, and other important records.
 
 **Journaling** and **note-taking** are two essential activities that promote organization, track sequential steps, and provide thorough documentation for assignments and projects. Human memory is inherently limited. Many inventors and experts frequently have their personal notes examined to understand their perspectives, discoveries, or life experiences, which often serve as historical or biographical references. Documenting personal growth and positive milestones along life's journey also becomes a cherished form of memorabilia. All of this can be seamlessly accomplished using the JurnalTX Application.
 
@@ -16,7 +16,7 @@ Latest: **Version 1.2.0**
 ---
 
 ## Download
-Please visit the **Releases** page to download the available version of the application. Click the link below:
+Please visit the **Releases** page to download the available Version of the application. Click the link below:
 
 [Download JurnalTX – GitHub Releases](https://github.com/mrc24tx/JurnalTX/releases)
 
@@ -32,18 +32,18 @@ Follow these steps:
 
 1. Download the **.tar.gz** file from [https://github.com/mrc24tx/JurnalTX/releases](https://github.com/mrc24tx/JurnalTX/releases).
 > [!NOTE]
-> For example, version 1.2.0 --> `jurnaltx_1.2.0_linux_amd64_en.tar.gz`
+> For example, Version 1.3.0 --> `jurnaltx_1.3.0_linux_amd64_en.tar.gz`
 2. Extract the downloaded archive.
-3. Open the `jurnaltx_1.2.0_linux_amd64_en` *folder*.
-4. Move the `jurnalTX_v1-2-0_en` *folder* to your preferred directory.
-5. Next, open the `jurnalTX_v1-2-0_en` *folder* and locate the `JurnalTX.bin` *file*.
+3. Open the `jurnaltx_1.3.0_linux_amd64_en` *folder*.
+4. Move the `jurnalTX_v1-3-0_en` *folder* to your preferred directory.
+5. Next, open the `jurnalTX_v1-3-0_en` *folder* and locate the `JurnalTX.bin` *file*.
 6. Ensure that the `JurnalTX.bin` *file* has permission to run as an *executable*. To do this, right-click the *file*, open its properties/permissions, and enable the **Run as executable** option.
 7. Double-click the `JurnalTX.bin` *file* to launch the application.
 
 Subsequently, create or designate an empty *folder* to serve as the storage directory for all your Notes and Journals.
 
 > [!CAUTION]
-> Do not execute the `JurnalTX.bin` *file* from outside the `jurnalTX_v1-2-0_en` *folder*. Doing so may cause the application to lose its directory paths or the mapping of required functions and files.
+> Do not execute the `JurnalTX.bin` *file* from outside the `jurnalTX_v1-2-2_en` *folder*. Doing so may cause the application to lose its directory paths or the mapping of required functions and files.
 
 **Linux Application Menu Integration**
 
@@ -381,22 +381,36 @@ Consequently, all your journal entries and notes are preserved as standard Markd
 
 On the opened page, Journal or Note, can be exported to PDF from right click menu.
 
+Page break and page number (version 1.3.0).
+
 ---
 
-### 23. Song Player (Version 1.2.0)
+### 23. HTML Exporting for Journals or Notes (Version 1.3.0)
+
+On the opened page, Journal or Note, can be exported to HTML from right click menu.
+
+This HTML file can be directly placed on your website or blog.
+
+---
+
+### 24. Song Player (Version 1.2.0)
 
 While you are typing, you can play your favorite songs which you have put in `Songs` folder. There is a bar which contains standard music player buttons such as Play, Pause, Next, Previous, Stop, and the song title.
 
+> [!NOTE]
+> Audio Format supported:
+> `MP3, OGG, OGX, OGA, M4A, AAC, WMA, OPUS, FLAC, WAV, WV, ALAC, APE, TTA, AIFF` (Version 1.3.0).
+
 ---
 
-### 24. Settings and Interface Customization
+### 25. Settings and Interface Customization
 
 Located above the note search bar is the **Settings** icon.
 Click this icon to customize the interface color scheme and configure application preferences to suit your workflow.
 
 ---
 
-### 25. Theme Customization (Advanced)
+### 26. Theme Customization (Advanced)
 
 You can install custom editor themes using custom XML *files*.
 
@@ -432,7 +446,7 @@ The application is developed using the Python programming language and its suppo
 
 ## Support and Development
 
-JurnalTX version 1.2.0 is available **100% free and private** for personal use.
+JurnalTX Version 1.3.0 is available **100% free and private** for personal use.
 
 If you have suggestions, feedback, bug reports, or would like to share your experience using the application, please submit them via the **Issues** tab on GitHub:
 
