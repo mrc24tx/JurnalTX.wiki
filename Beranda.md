@@ -1,6 +1,6 @@
 # JurnalTX – Aplikasi Jurnal Versi Desktop Linux
 
-Latest: **Versi 1.2.0**
+Latest: **versi 1.3.0**
 
 <img width="200" height="200" alt="logojurnaltx" src="https://github.com/user-attachments/assets/3aba1629-acb1-4aac-ae92-1756546cc593" style="pading-top:25; padding-bottom:24" />
 
@@ -32,18 +32,18 @@ Langkah-langkah:
 
 1. Unduh *file* **.tar.gz** dari halaman [https://github.com/mrc24tx/JurnalTX/releases](https://github.com/mrc24tx/JurnalTX/releases).
 > [!NOTE]
-> Misal, versi 1.2.0 --> `jurnaltx_1.2.0_linux_amd64_en.tar.gz`
+> Misal, versi 1.3.0 --> `jurnaltx_1.3.0_linux_amd64_en.tar.gz`
 2. Ekstrak unduhan.
-3. Masuk ke dalam *folder* `jurnaltx_1.2.0_linux_amd64_en`.
-4. Pindahkan *folder* `jurnalTX_v1-2-0_en` ke direktori yang Anda inginkan.
-5. Lalu, masuk ke dalam *folder* `jurnalTX_v1-2-0_en` dan temukan *file* `JurnalTX.bin`.
+3. Masuk ke dalam *folder* `jurnaltx_1.3.0_linux_amd64_en`.
+4. Pindahkan *folder* `jurnalTX_v1-3-0_en` ke direktori yang Anda inginkan.
+5. Lalu, masuk ke dalam *folder* `jurnalTX_v1-3-0_en` dan temukan *file* `JurnalTX.bin`.
 6. Pastikan *file* `JurnalTX.bin` memiliki izin untuk dijalankan sebagai *executable*. Caranya, klik kanan pada *file* tersebut, kemudian aktifkan opsi **Run as executable**.
 7. Klik dua kali pada *file* `JurnalTX.bin` untuk menjalankan aplikasi.
 
 Selanjutnya, buat atau tentukan sebuah *folder* kosong yang akan digunakan sebagai tempat penyimpanan seluruh Catatan dan Jurnal Anda.
 
 > [!CAUTION]
-> Jangan menjalankan *file* `JurnalTX.bin` dari luar *folder* `jurnalTX_v1-1-0_en`. Hal tersebut dapat menyebabkan aplikasi kehilangan *path* atau pemetaan fungsi dan *file*-*file* yang diperlukan.
+> Jangan menjalankan *file* `JurnalTX.bin` dari luar *folder* `jurnalTX_v1-3-0_en`. Hal tersebut dapat menyebabkan aplikasi kehilangan *path* atau pemetaan fungsi dan *file*-*file* yang diperlukan.
 
 **Integrasi dengan menu aplikasi Linux**
 
@@ -381,22 +381,36 @@ Dengan demikian, data jurnal dan data catatan anda tersimpan sebagai *file* Mark
 
 Pada halaman yang sedang terbuka, baik halaman Jurnal atau Catatan, dapat diekspor ke PDF dengan cara klik kanan dan pilih **Export to PDF**.
 
+Pemisah halaman (Page Break) dan nomor halaman (Versi 1.3.0).
+
 ---
 
-### 23. Pemutar Lagu (Versi 1.2.0)
+### 23. Ekspor Jurnal dan Catatan ke HTML (Versi 1.3.0)
+
+Pada halaman yang sedang terbuka, baik halaman Jurnal atau Catatan, dapat diekspor ke HTML dengan cara klik kanan dan pilih **Export to HTML**.
+
+File HTML ini dapat langsung diletakkan pada website atau blog anda.
+
+---
+
+### 24. Pemutar Lagu (Versi 1.2.0)
 
 Ketika anda mengetik, anda bisa memutar lagu favorit yang telah anda masukkan ke folder `Songs`. Terdapat bar yang berisi tombol standar dari music player seperti Play, Pause, Stop, Next, Previous, dan judul lagu yang sedang diputar.
 
+> [!NOTE]
+> Audio Format supported:
+> `MP3, OGG, OGX, OGA, M4A, AAC, WMA, OPUS, FLAC, WAV, WV, ALAC, APE, TTA, AIFF` (Versi 1.3.0).
+
 ---
 
-### 24. Pengaturan dan Kustomisasi Tampilan
+### 25. Pengaturan dan Kustomisasi Tampilan
 
 Di atas kolom pencarian catatan terdapat ikon **Settings**.
 Klik ikon tersebut untuk melakukan kustomisasi warna tampilan dan pengaturan aplikasi sesuai selera.
 
 ---
 
-### 25. Kustomisasi Tema (Advanced Custom)
+### 26. Kustomisasi Tema (Advanced Custom)
 
 Anda dapat menambahkan tema sendiri menggunakan *file* XML kustom.
 
@@ -432,7 +446,7 @@ Aplikasi ini dibangun menggunakan bahasa pemrograman python dan library pendukun
 
 ## Dukungan dan Pengembangan
 
-JurnalTX versi 1.2.0 tersedia **100% gratis dan privat** untuk digunakan.
+JurnalTX versi 1.3.0 tersedia **100% gratis dan privat** untuk digunakan.
 
 Jika anda memiliki saran, masukan, laporan masalah, atau pengalaman selama menggunakan aplikasi ini, silakan menyampaikannya melalui tab **Issues** pada GitHub.
 
