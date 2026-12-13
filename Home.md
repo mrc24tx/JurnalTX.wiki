@@ -45,6 +45,19 @@ Subsequently, create or designate an empty *folder* to serve as the storage dire
 > [!CAUTION]
 > Do not execute the `JurnalTX.bin` *file* from outside the `jurnalTX_v1-2-2_en` *folder*. Doing so may cause the application to lose its directory paths or the mapping of required functions and files.
 
+If the app has an error occured, just install dependancies below on your system:
+```bash
+sudo apt install libgtksourceview-5-0 \
+  gir1.2-gtksource-5 \
+  gir1.2-gtk-4.0 \
+  gir1.2-pango-1.0 \
+  gir1.2-gdkpixbuf-2.0 \
+  gir1.2-graphene-1.0 \
+  gstreamer1.0-plugins-good \
+  gstreamer1.0-plugins-ugly \
+  gstreamer1.0-libav
+```
+
 **Linux Application Menu Integration**
 
 You may create a `.desktop` *file* to display the JurnalTX application within your computer's application menu. Use `logojurnaltx.png` as the application icon.
