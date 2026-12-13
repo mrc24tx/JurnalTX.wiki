@@ -45,6 +45,19 @@ Selanjutnya, buat atau tentukan sebuah *folder* kosong yang akan digunakan sebag
 > [!CAUTION]
 > Jangan menjalankan *file* `JurnalTX.bin` dari luar *folder* `jurnalTX_v1-3-0_en`. Hal tersebut dapat menyebabkan aplikasi kehilangan *path* atau pemetaan fungsi dan *file*-*file* yang diperlukan.
 
+Jika ada error di aplikasi, install dependancies yang dibutuhkan dengan perintah:
+```bash
+sudo apt install libgtksourceview-5-0 \
+  gir1.2-gtksource-5 \
+  gir1.2-gtk-4.0 \
+  gir1.2-pango-1.0 \
+  gir1.2-gdkpixbuf-2.0 \
+  gir1.2-graphene-1.0 \
+  gstreamer1.0-plugins-good \
+  gstreamer1.0-plugins-ugly \
+  gstreamer1.0-libav
+```
+
 **Integrasi dengan menu aplikasi Linux**
 
 Anda dapat membuat *file* `.desktop` agar aplikasi JurnalTX tampil di menu aplikasi komputer. Gunakan `logojurnaltx.png` sebagai ikon aplikasi.
