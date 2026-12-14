@@ -47,15 +47,14 @@ Subsequently, create or designate an empty *folder* to serve as the storage dire
 
 If the app has an error occured, just install dependancies below on your system:
 ```bash
-sudo apt install libgtksourceview-5-0 \
+sudo apt install gir1.2-gtk-4.0 \
   gir1.2-gtksource-5 \
-  gir1.2-gtk-4.0 \
-  gir1.2-pango-1.0 \
-  gir1.2-gdkpixbuf-2.0 \
-  gir1.2-graphene-1.0 \
+  libgtk-4-media-gstreamer \
   gstreamer1.0-plugins-good \
   gstreamer1.0-plugins-ugly \
-  gstreamer1.0-libav
+  gstreamer1.0-libav \
+  librsvg2-common \
+  python3-pygments
 ```
 
 **Linux Application Menu Integration**
