@@ -54,6 +54,7 @@ sudo apt install gir1.2-gtk-4.0 \
   gstreamer1.0-plugins-ugly \
   gstreamer1.0-libav \
   librsvg2-common \
+  python3-gi-cairo \
   python3-pygments
 ```
 
