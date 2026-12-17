@@ -416,7 +416,7 @@ While you are typing, you can play your favorite songs which you have put in `So
 
 > [!NOTE]
 > Audio Format supported:
-> `MP3, OGG, OGX, OGA, M4A, AAC, WMA, OPUS, FLAC, WAV, WV, ALAC, APE, TTA, AIFF`.
+> `MP3, OGG, OGX, OGA, M4A, AAC, WMA, OPUS, FLAC, WAV, WV, ALAC, APE, TTA, AIFF, DSF`.
 
 ---
 
